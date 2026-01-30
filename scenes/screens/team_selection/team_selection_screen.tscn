@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3 uid="uid://qieajfyiloa5"]
+
+[ext_resource type="Texture2D" uid="uid://dyoksjlfj4f8t" path="res://assets/art/ui/teamselection/team-selection-background.png" id="1_n3cin"]
+[ext_resource type="Script" uid="uid://dp4s5gf4s68nf" path="res://scenes/screens/team_selection/team_selection_screen.gd" id="1_x2jep"]
+[ext_resource type="Texture2D" uid="uid://crgigtgjjhc3m" path="res://assets/art/ui/teamselection/select-team-label.png" id="2_l2e3y"]
+
+[node name="TeamSelectionScreen" type="Node"]
+script = ExtResource("1_x2jep")
+music = 1
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_n3cin")
+
+[node name="TeamSelectTexture" type="TextureRect" parent="Background"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -106.0
+offset_top = 20.0
+offset_right = 106.0
+offset_bottom = 49.0
+grow_horizontal = 2
+texture = ExtResource("2_l2e3y")
+stretch_mode = 2
+
+[node name="FlagsContainer" type="Control" parent="Background"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
